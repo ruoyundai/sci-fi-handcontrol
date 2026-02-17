@@ -1,0 +1,7 @@
+{
+  "name": "Sci-Fi Sonic Hand Controller",
+  "description": "A futuristic hand-tracking audio controller that uses webcam gestures to adjust Volume, Bass, and Treble. Features a metallic fluorescent blue UI and real-time hand locking for precision control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
